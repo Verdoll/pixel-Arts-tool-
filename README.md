@@ -9,6 +9,7 @@
 ## Technologies
 - **Python**
 - **Pygame**
+- **Pytest**
 
 ---
 
@@ -20,6 +21,7 @@
 - FPS changer
 - RGB changer colors
 - Change size of Brush
+- tests some func
 
 ---
 
